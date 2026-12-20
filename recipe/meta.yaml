@@ -3,7 +3,7 @@
 
 package:
   name: r-licors
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 75f9aa6019f133d9967f53c4c8201744b10f46fc07eaab7e634b82290d492cc9
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
